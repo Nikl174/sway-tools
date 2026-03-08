@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-from PyQt5.QtCore import ws
 import sys
 from collections import deque
 import subprocess

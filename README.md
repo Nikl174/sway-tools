@@ -4,7 +4,7 @@ Some simple scripts improving sway experience
 
 ## Tools
 
-- `./sway-new-workspace.py` a small python script creating a new workspaces on the smallest available number
+- `./sway-new-workspace.py` a small python script creating a new workspaces on the smallest available number, inspired [from here](https://github.com/nzig/sway-new-workspace) but wanted a script version (no building required, just python)
     ```bash
     usage: sway-new-workspace.py [-h] [-m] [-f]
 
